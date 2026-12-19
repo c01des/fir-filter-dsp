@@ -38,7 +38,7 @@ def style(ax):
 
 def main():
     h = d.design()
-    (ROOT / "firmware" / "fir_coeffs.h").write_text(d.c_header(h), encoding="utf-8", newline="\n")
+    (ROOT / "firmware" / "fir_coeffs.h").write_text(d.c_header(h), encoding="utf-8")
     lo, hi = d.band_edges(h)
     tone_db = d.gain_db(h, TONES) + 0.0
     result = {
