@@ -1,0 +1,80 @@
+{
+  "report_values": {
+    "sim_period_ms": 3.34,
+    "sim_frequency_hz": 299,
+    "board_period_ms": 3.5,
+    "board_frequency_hz": 285.714
+  },
+  "report_arithmetic": {
+    "sim": 299.4,
+    "board": 285.7
+  },
+  "measured_sim": {
+    "periods": 25,
+    "frequency_hz": 299.9749,
+    "period_ms_mean": 3.3336,
+    "period_ms_min": 3.3221,
+    "period_ms_max": 3.378,
+    "span_ms": 83.3403,
+    "px_per_ms": 17.8481
+  },
+  "measured_board": {
+    "periods": 29,
+    "frequency_hz": 299.9306,
+    "period_ms_mean": 3.3341,
+    "period_ms_min": 3.323,
+    "period_ms_max": 3.3796,
+    "span_ms": 96.689,
+    "px_per_ms": 17.8481
+  },
+  "input_components_hz": [
+    50.0,
+    301.0,
+    1998.0
+  ],
+  "input_spectrum_resolution_hz": 10.0,
+  "fs_check": {
+    "8000": {
+      "gain_50": 0.003,
+      "gain_300": 1.0,
+      "gain_2000": 0.001,
+      "startup_fit_mse": 0.0075,
+      "shift_ms": -0.8
+    },
+    "16000": {
+      "gain_50": 0.167,
+      "gain_300": 1.0,
+      "gain_2000": 0.003,
+      "startup_fit_mse": 0.0192,
+      "shift_ms": 2.3
+    },
+    "24000": {
+      "gain_50": 0.588,
+      "gain_300": 1.0,
+      "gain_2000": 0.005,
+      "startup_fit_mse": 0.1981,
+      "shift_ms": 0.05
+    },
+    "32000": {
+      "gain_50": 0.963,
+      "gain_300": 1.0,
+      "gain_2000": 0.009,
+      "startup_fit_mse": 0.4562,
+      "shift_ms": 0.55
+    },
+    "44100": {
+      "gain_50": 1.153,
+      "gain_300": 1.0,
+      "gain_2000": 0.006,
+      "startup_fit_mse": 0.6363,
+      "shift_ms": 1.0
+    },
+    "48000": {
+      "gain_50": 1.161,
+      "gain_300": 1.0,
+      "gain_2000": 0.002,
+      "startup_fit_mse": 0.6435,
+      "shift_ms": 1.05
+    }
+  }
+}

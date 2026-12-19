@@ -1,0 +1,26 @@
+{
+  "assumed_fs_hz": 8000.0,
+  "num_taps": 101,
+  "order": 100,
+  "band_hz": [
+    200.0,
+    400.0
+  ],
+  "window": "hamming",
+  "minus_3db_edges_hz": [
+    224.6,
+    375.4
+  ],
+  "peak_gain_db": 0.0,
+  "gain_db_at": {
+    "50 Hz": -49.41,
+    "300 Hz": -0.0,
+    "2000 Hz": -63.02
+  },
+  "gain_db_at_cutoffs": [
+    -5.45,
+    -5.43
+  ],
+  "group_delay_ms": 6.25,
+  "symmetric": true
+}

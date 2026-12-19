@@ -1,0 +1,18 @@
+Output of: python -m pytest -v (Python 3.14, gcc 13.2, Windows 10)
+
+test_c_filter.py::test_matches_scipy_on_three_tones PASSED
+test_c_filter.py::test_impulse_response_is_the_coefficients PASSED
+test_c_filter.py::test_versions_agree_on_noise PASSED
+test_c_filter.py::test_steady_state_amplitude_at_300_hz PASSED
+test_design.py::test_order_and_taps PASSED
+test_design.py::test_linear_phase PASSED
+test_design.py::test_gains PASSED
+test_design.py::test_half_power_band_inside_cutoffs PASSED
+test_design.py::test_committed_header_matches_design PASSED
+test_fs_check.py::test_8khz_fits_best_and_high_rates_pass_50hz PASSED
+test_report_figures.py::test_report_arithmetic PASSED
+test_report_figures.py::test_simulation_output_is_300_hz PASSED
+test_report_figures.py::test_board_output_is_300_hz_not_285 PASSED
+test_report_figures.py::test_time_axis_calibration PASSED
+test_report_figures.py::test_input_has_three_tones PASSED
+============================= 15 passed ==============================
